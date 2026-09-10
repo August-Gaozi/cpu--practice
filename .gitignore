@@ -1,0 +1,14 @@
+# Scala/Chisel 构建缓存和生成产物
+.scala-build/
+.bsp/
+.metals/
+target/
+out/
+build/
+generated/
+
+# 填空练习开始前的本地参考备份
+.exercise-backup/
+
+# macOS 文件夹元数据
+.DS_Store
